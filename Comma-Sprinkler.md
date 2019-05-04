@@ -3,7 +3,9 @@
 * Finalized algorithm
 
 ```
-- Note: the order of the word does not change and comma always comes after a word. Namely, if we find a comma for word X, then we will know that for every i word we need to append comma, and for every i+1 word we need to append we comma to i word.
+- Note: the order of the word does not change and comma always comes after a word. 
+Namely, if we find a comma for word X, then we will know that for every i word we need to append comma, 
+and for every i+1 word we need to append we comma to i word.
 
 we have 4 data structure
 ArrayList tokens // this keeps track of our mutable string result
