@@ -14,3 +14,22 @@
 * Tree
    * Balance between advantage of array and linked list is using ``` Heap ```
    * Heaps can do every operation in ``` Theta(logn) ```
+
+### Stack ADT 
+* Use: Last in first out (LIFO), used for recursion, parsing and backtracking
+* Operations: All operation are constant time; push and pop
+* Implementation: Array and LinkedList
+   * In array, loop invariant is to make sure ``` var top ``` contains index to the top of the stack
+
+### Queue ADT
+* Use: First in first out (FIFO), used for queue of jobs in OS, network hub with queue of packet to transmit
+* Implementation:
+   * Array: we use two variables ``` var rear ``` ``` var front ```. If ``` front ``` is at index 0, then for every insertion, other elements must be moved, which cost time. So, we can make array into a circular array, such that when there is an insertion, ``` var rear ``` increments index, when you remove an element, ``` var front ``` increments index. 
+
+### Priority Queue ADT:
+* Similar to FIFO Queue, but each element has a priority, thus when inserted it can move to the front of the queue if it has higher priority.
+* Implementation:
+   * Heaps, AVL, Red-black
+   * Operations are ``` Theta (log n) ```
+
+
