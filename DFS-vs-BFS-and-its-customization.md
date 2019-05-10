@@ -14,7 +14,6 @@
         
 
 ### Problems
-* To learn how to customize graph traversal, I will solve as many problems as I can
    * [Rushmore](https://open.kattis.com/problems/secretchamber) 
       * Solution: Reachability
       * Customization: Using BFS; start from source and check whether popped node from Queue equals the the target
