@@ -8,3 +8,4 @@
 
 ## How to keep loop invariant?
 * Use assertion that either says true or false about the state of the loop. It gives us information that the algorithm has gone correct or wrong.
+* Assertion must hold true during loop invariant
